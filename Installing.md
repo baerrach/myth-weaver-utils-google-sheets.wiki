@@ -1,8 +1,8 @@
 # Installing
 
-*WARNING*: The current version is not available as a Google App. This means you need to make a copy of the example sheet, and do some extra steps before you can use it. Unfortunately this means that new code changes will not be available to you. I hope to copy versions of the code here so that you can cut-n-paste into your project and when I work out how to create an App properly then you wont need to do that anyway.
+*WARNING*: The current version is not available as a Google App. This means you need to make a copy of the example sheet, and do some extra steps before you can use it. Unfortunately this means that new code changes will not be available to you. ~~I hope to copy versions of the code here so that you can cut-n-paste into your project and when I work out how to create an App properly then you wont need to do that anyway.~~
 
-*NOTE*: Google want to charge me $5 to authenticate my developer account before they will allow me to publish this as a sheet add-on. Bugger that. Until someone has a better option you are stuck copying the example sheet as noted below. This will make getting new version more painful, as you will need to go through the whole copy process again, but since the only thing you should need to do is provide a Sheet Id for each character you want to work with there is little extra pain for you.
+*NOTE*: Google want to charge me $5 to authenticate my developer account before they will allow me to publish this as a sheet add-on. Bugger that. Until someone has a better option you are stuck re-copying the example sheet as noted below. This will make getting new version more painful, as you will need to go through the whole copy process again, but since the only thing you should need to do is provide a Sheet Id for each character you want to work with there is little extra pain for you. You may also need to adjust any databases that you have made local modifications to.
 
 ## Copy the example sheet
 
