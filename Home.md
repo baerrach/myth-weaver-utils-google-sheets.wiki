@@ -1,10 +1,12 @@
 # Using Dossier Dominator
 
-After installation, you need to have a single spreadsheet named `Characters`, the first column contains the Myth-Weaver Sheet Id of the characters you want to work with. 
+After installation, you need to have a single spreadsheet named `Characters`, the first column contains the Myth-Weaver Sheet Id of the characters you want to work with. You will also need spreadsheets containing copies of the databases
 
 All of the commands, except for statblock generation, use a cached copy of your Myth-Weavers character sheet that is stored in the `Sheet Data` column of the Characters sheet.
 
-*Note*: all menu options contain hints in ()s that indicate what spreadsheet needs to be active, and what cell needs to be selected. Some commands will work anywhere and indicate what data is being used.
+*Note*: all menu options contain hints in ()s that indicate what spreadsheet needs to be active, and what cell needs to be selected. Some commands will work anywhere and indicate what data will be used.
+
+# Available Commands 
 
 ## Get current character sheet data ("Characters:active row")
 
