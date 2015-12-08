@@ -6,7 +6,7 @@
 
 ## Copy the example sheet
 
-Open `https://docs.google.com/spreadsheets/d/1RcDCJZRbLlAke_T8vA5V0fyaWblSwtjCW7AeJrAZmDA/edit?usp=sharing` and then `File > Make a copy`
+Open https://docs.google.com/spreadsheets/d/1RcDCJZRbLlAke_T8vA5V0fyaWblSwtjCW7AeJrAZmDA/edit?usp=sharing and then `File > Make a copy`
 
 ## Bind the triggers
 
