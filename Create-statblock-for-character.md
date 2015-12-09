@@ -100,15 +100,29 @@ Skills are broken into three sections in the statblock; trained, untrained, and 
 
 Spells are taken from "Spells & Powers" of the character sheet.
 
-Fields take one of two forms:
+These take one of two forms:
+* Spell definitions
+* Statblock commands
 
-* Spell definition
-* {<classname>:Type:<Arcane || Divine>:<Prepared || Spontaneous>}
+## Statblock commands
+
+Are contained within {}s as defined earlier.
+
+### Define the spell casting class details 
+
+Spell casting class details are of the form {<classname>:Type:Arcane || Divine:Prepared || Spontaneous}.
+e.g. {Wizard:Type:Arcane:Prepared}, {Cleric:Type:Divine:Prepared}, {Sorcerer:Type:Arcane:Spontaneous}
+
+Once the classname has been defined it will be used as the default classname in spell definitions.
+
+The format of the statblock for spells differs whether it is Prepared or Spontaneous.
+
+If no spell casting class details are defined a reasonable statblock is generated but spell levels can not be auto-located in the `spellsdb`.
 
 ## Spell definition
 
-<name>:<note>:<classname>; where note and classname are optional.
+Spell definitions are of the form <name>:<note>:<classname>; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions
 
-Once you have defined the spell type your class uses, e.g. {Wizard:Type:Arcane:Prepared} then this will set the default classname for all spell definitions
+Once the spell casting class details are defined then this will set the default classname for all spell definitions.
 
 # Dailies
