@@ -101,8 +101,8 @@ Skills are broken into three sections in the statblock; trained, untrained, and 
 Spells are taken from "Spells & Powers" of the character sheet.
 
 These take one of two forms:
-* Spell definitions
 * Statblock commands
+* Spell definitions
 
 ## Statblock commands
 
@@ -119,10 +119,53 @@ The format of the statblock for spells differs whether it is Prepared or Spontan
 
 If no spell casting class details are defined a reasonable statblock is generated but spell levels can not be auto-located in the `spellsdb`.
 
+### Example Prepared statblock
+
+**_Spells_**:  
+**Wizard (Arcane Prepared)**  
+**Wizard Level 0** (DC 14) Spells per day 3, Bonus spells 1:  
+\- used /- available **Daze** *enchantment (compulsion) [mind-affecting]*  
+\- used /- available **Ghost** *Sound illusion (figment)*  
+\- used /- available **Prestidigitation** *universal*  
+**Wizard Level 1** (DC 15) Spells per day 1/Arcane School 1, Bonus spells 1:  
+0 used /1 available **Obscuring Mist** *(Arcane School) conjuration (creation)*  
+1 used /2 available **Sleep enchantment** *(compulsion) [mind-affecting]*  
+
+### Example Spontaneous statblock
+
+**_Spells_**:  
+**Sorcerer (Arcane Spontaneous)**  
+**Sorcerer Level 0** (DC 14) Spells per day -, used 0:  
+\- used **Daze** *enchantment (compulsion) [mind-affecting]*  
+\- used **Detect Magic** *(divination)*  
+\- used **Ghost Sound** *illusion (figment)*  
+\- used **Prestidigitation** *universal*  
+**Sorcerer Level 1** (DC 15) Spells per day 4, Bonus spells 1, used 1:  
+0 used **Obscuring Mist** *conjuration (creation)*  
+1 used **Sleep** *enchantment (compulsion) [mind-affecting]*
+
+### Example default statblock
+
+**_Spells_**:  
+**Unknown Level 0** (DC 14) Spells per day 3, Bonus spells 0:  
+**---- Orisons (L0) ----**  
+1 **Enhanced Diplomacy**  
+1 **Create Water conjuration** *(creation) [water]*  
+1 **Guidance** *divination*  
+**---- Level 1 ----**  
+1 **Nobility Divine Favour**  
+**Trade Floating Disk**  
+1 **Burning Disarm** *transmutation [fire]*  
+1 **Obscuring Mist** *conjuration (creation)*
+
+**Note**: The lines are are not identifiable as spells still get bolded like a spell. The "Mem" value of the character sheet is at the beginning of the line. Everything is under "Unknown Level 0" which means the spell meta data for per day, bonus spells, save dc are not includable.
+
 ## Spell definition
 
-Spell definitions are of the form `<name>:<note>:<classname>`; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions
+Spell definitions are of the form `<name>:<note>:<classname>`; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions.
 
-Once the spell casting class details are defined then this will set the default classname for all spell definitions.
+If note is specified then it will be appended to the name in the statblock. This is useful for when an ability increases the DC of the spell, or maybe the duration.
+
+Once the spell casting class details are defined then this will set the default classname for all spell definitions. You will only need to specify a classname if you are somehow able to cast spells from different classes; e.g. multi-classing, an archetype ability, or gestalt.
 
 # Dailies
