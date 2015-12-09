@@ -102,8 +102,12 @@ Spells are taken from "Spells & Powers" of the character sheet.
 
 Fields take one of two forms:
 
-* Spell definition<name>:<note>:<classname>; where note and classname are optional.
+* Spell definition
 * {<classname>:Type:<Arcane || Divine>:<Prepared || Spontaneous>}
+
+## Spell definition
+
+<name>:<note>:<classname>; where note and classname are optional.
 
 Once you have defined the spell type your class uses, e.g. {Wizard:Type:Arcane:Prepared} then this will set the default classname for all spell definitions
 
