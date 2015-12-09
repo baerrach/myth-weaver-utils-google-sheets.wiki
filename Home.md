@@ -2,32 +2,22 @@
 
 After installation, you need to have a single spreadsheet named `Characters`, the first column contains the Myth-Weaver Sheet Id of the characters you want to work with. You will also need spreadsheets containing copies of the databases
 
-All of the commands, except for statblock generation, use a cached copy of your Myth-Weavers character sheet that is stored in the `Sheet Data` column of the Characters sheet.
+All of the commands, except for statblock generation, use a cached copy of your Myth-Weavers character sheet that is stored in the `Sheet Data` column of the `Characters` sheet.
 
 *Note*: all menu options contain hints in ()s that indicate what spreadsheet needs to be active, and what cell needs to be selected. Some commands will work anywhere and indicate what data will be used.
 
-# Available Commands 
+# Available Commands
 
-## Get current character sheet data ("Characters:active row")
+## Myth-Weaver
 
-[Get current character sheet data ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Get-current-character-sheet-data)
-  
-## Get all character sheet data (using all "Characters:Sheet Id")
+* [Get current character sheet data ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Get-current-character-sheet-data)
+* [Get all character sheet data (using all "Characters:Sheet Id")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Get-all-character-sheet-data)
+* [Create dossier of skills](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-dossier-of-skills)
+* [Create dossier summary (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-dossier-summary)
+* [Create GM dice roll bbcodes (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-GM-dice-roll-bbcodes)
+* [Create statblock for character ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-statblock-for-character)
 
-[Get all character sheet data (using all "Characters:Sheet Id")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Get-all-character-sheet-data)
+## Administration
 
-## Create dossier of skills
-
-[Create dossier of skills](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-dossier-of-skills)
-
-## Create dossier summary (using all "Characters")
-
-[Create dossier summary (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-dossier-summary)
-
-## Create GM dice roll bbcodes (using all "Characters")
-
-[Create GM dice roll bbcodes (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-GM-dice-roll-bbcodes)
-
-## Create statblock for character ("Characters:active row")
-
-[Create statblock for character ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-statblock-for-character)
+* [Cleanse selected region](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Cleanse-selected-region)
+* [Cleanse current sheet (can take 30 minutes)](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Cleanse-current-sheet)
