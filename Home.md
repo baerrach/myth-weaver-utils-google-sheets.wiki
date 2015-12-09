@@ -17,7 +17,7 @@ All of the commands, except for statblock generation, use a cached copy of your 
 * [Create GM dice roll bbcodes (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-GM-dice-roll-bbcodes)
 * [Create statblock for character ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-statblock-for-character)
 
-## Administration
+## Data Cleansing
 
 * [Cleanse selected region](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Cleanse-selected-region)
 * [Cleanse current sheet (can take 30 minutes)](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Cleanse-current-sheet)
