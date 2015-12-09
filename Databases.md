@@ -18,7 +18,7 @@ Each databases has a function named `copy*` that can be run to create a new spre
 
 In the toolbar click `Select function` and choose the copy function for the database you want to update, e.g. copySpellDb to copy the spell database.
 
-Click the `Run` button. *WAIT*. This may take some time, maybe thirty minutes, as it needs to copy the original database locally and then cleanse it. Progress of the command is logged to the `Log` spreadsheet and you can tell when the command has completed because the `Running function` notification at the top of the Script editor window will disappear.
+Click the `Run` button and **WAIT**. This may take some time, maybe thirty minutes, as it needs to copy the original database locally and then cleanse it. Progress of the command is logged to the `Log` spreadsheet and you can tell when the command has completed because the `Running function` notification at the top of the Script editor window will disappear.
 
 # Copy any local modifications
 If you have made any local modifications to your copy of the databases, then you will want to copy those into your new version of the database.
