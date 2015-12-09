@@ -1,1 +1,3 @@
-.
+The command `Data Cleansing > Cleanse current sheet` does exactlty the same thing as [Cleanse selected region](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Cleanse-selected-region) except the region is the entire spreadsheet.
+
+Because the spreadsheet may be large (over thousands of rows) replacing all the smart characters with the dumb equivalents can take time, sometimes as long as thirty minutes.
