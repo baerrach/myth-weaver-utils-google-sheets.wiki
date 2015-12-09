@@ -38,7 +38,7 @@ Adjustments are valuable as they show **how** the total value is calculated. On 
 
 # Traits
 
-All traits are of the form {<type>:<category>:<name>:<selection>} where type, category, and name must match values in the `traitsdb`, and selection is an optional value.
+All traits are of the form `{<type>:<category>:<name>:<selection>}` where type, category, and name must match values in the `traitsdb`, and selection is an optional value.
 
 Each of the trait blocks "Racial traits", "Traits", and "Drawbacks" will use the trait:category:name:selection as the text to display in the statblock as the OOC text, and the OOC message will be the `Description` field of the `traitsdb`. If there was a selection then that will be appended to the OOC message block as well.
 
@@ -50,13 +50,13 @@ This is a list of all your race's special features.
 
 *This is the second most incomplete data set.* The maintainer, jreyst@gmail.com, may not want to include the race traits in his traits database. I've yet to hear back from my request. If he is not interested then I will separate that information out into another spreadsheet and maintain it myself.
 
-Racial traits are of the form {Trait:Racial:<race>:<racial feature>}. The racial feature should match the wording on the d20pfsrd page for that race.
+Racial traits are of the form `{Trait:Racial:<race>:<racial feature>}`. The racial feature should match the wording on the d20pfsrd page for that race.
 
 # Traits
 
 This is a list of all your non-race traits.
 
-Traits are of the general form {<type>:<category>:<name>:<selection>}.
+Traits are of the general form `{<type>:<category>:<name>:<selection>}`.
 
 The best way to find the correct type and category is to search the spreadsheet for the name of the trait.
 
@@ -66,11 +66,11 @@ This is a list of your drawbacks.
 
 *This is an incomplete data set.* [Issue: Add drawbacks](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/37)
 
-Drawbacks are of the form {Drawback::<name>}. **Note**: Category is left empty.
+Drawbacks are of the form `{Drawback::<name>}`. **Note**: Category is left empty.
 
 # Class Features
 
-Class features are of the form {Class:<class>:<feature>:<selection>} defined in the "Feat/Class Features/Abilities" character sheet. The values for class and feature must match values in the `classdb`, and selection is an optional value.
+Class features are of the form `{Class:<class>:<feature>:<selection>}` defined in the "Feat/Class Features/Abilities" character sheet. The values for class and feature must match values in the `classdb`, and selection is an optional value.
 
 *This is an incomplete data set.*  [Issue: Additional classes in the classdb](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues?q=is%3Aissue+%22in+classdb%22+is%3Aopen)
 
@@ -86,7 +86,7 @@ Taken directly from the "Languages" text blocks of the character sheet and are p
 
 # Feats
 
-Feats are of the form {Feat:<type>:<name>:<selection>} defined in the "Feat/Class Features/Abilities" character sheet. The values for type and name must match values in the `classdb`, and selection is an optional value.
+Feats are of the form `{Feat:<type>:<name>:<selection>}` defined in the "Feat/Class Features/Abilities" character sheet. The values for type and name must match values in the `classdb`, and selection is an optional value.
 
 The best way to find the correct type is to search the spreadsheet for the name of the feat.
 
@@ -110,7 +110,7 @@ Are contained within {}s as defined earlier.
 
 ### Define the spell casting class details 
 
-Spell casting class details are of the form {<classname>:Type:Arcane || Divine:Prepared || Spontaneous}.
+Spell casting class details are of the form `{<classname>:Type:Arcane || Divine:Prepared || Spontaneous}`.
 e.g. {Wizard:Type:Arcane:Prepared}, {Cleric:Type:Divine:Prepared}, {Sorcerer:Type:Arcane:Spontaneous}
 
 Once the classname has been defined it will be used as the default classname in spell definitions.
@@ -121,7 +121,7 @@ If no spell casting class details are defined a reasonable statblock is generate
 
 ## Spell definition
 
-Spell definitions are of the form <name>:<note>:<classname>; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions
+Spell definitions are of the form `<name>:<note>:<classname>`; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions
 
 Once the spell casting class details are defined then this will set the default classname for all spell definitions.
 
