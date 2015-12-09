@@ -148,17 +148,14 @@ If no spell casting class details are defined a reasonable statblock is generate
 
 **_Spells_**:  
 **Unknown Level 0** (DC 14) Spells per day 3, Bonus spells 0:  
-**---- Orisons (L0) ----**  
-1 **Enhanced Diplomacy**  
-1 **Create Water conjuration** *(creation) [water]*  
-1 **Guidance** *divination*  
-**---- Level 1 ----**  
-1 **Nobility Divine Favour**  
-**Trade Floating Disk**  
-1 **Burning Disarm** *transmutation [fire]*  
-1 **Obscuring Mist** *conjuration (creation)*
+\- used **Daze** *enchantment (compulsion) [mind-affecting]*  
+\- used **Detect Magic** *(divination)*  
+\- used **Ghost Sound** *illusion (figment)*  
+\- used **Prestidigitation** *universal*  
+0 used **Obscuring Mist** *conjuration (creation)*  
+1 used **Sleep** *enchantment (compulsion) [mind-affecting]*
 
-**Note**: The lines are are not identifiable as spells still get bolded like a spell. The "Mem" value of the character sheet is at the beginning of the line. Everything is under "Unknown Level 0" which means the spell meta data for per day, bonus spells, save dc are not includable.
+**Note**: Any lines that are are not identifiable as spells still get bolded like a spell. The "Mem" value of the character sheet is at the beginning of the line. Everything is under "Unknown Level 0" which means the spell meta data for per day, bonus spells, and save dc are not includable for higher levels.
 
 ## Spell definition
 
@@ -169,3 +166,36 @@ If note is specified then it will be appended to the name in the statblock. This
 Once the spell casting class details are defined then this will set the default classname for all spell definitions. You will only need to specify a classname if you are somehow able to cast spells from different classes; e.g. multi-classing, an archetype ability, or gestalt.
 
 # Dailies
+
+Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` defined in the "Feat/Class Features/Abilities" character sheet. Where note is optional.
+
+# Adjustments
+
+Anything that has a 'value' should be adjustable, but right now this system might not yet support it (e.g. HP is not adjustable).
+
+All adjustments are specified in the Feat/Class Features/Abilities" character sheet and start with `+` or `-` [negative values not yet supported](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/36).
+
+The format of adjustments is `+<value>:<to>:<reason>:<conditional>` where value is the amount to adjust, to specifies what will be adjusted, the reason for the adjustment, and if conditional is `true` then the adjustment won't be part of the base calculation and will be shown in the statblock surrounded by ()s.
+
+If the amount to adjust is an ability, then the ability modifier will be used as the amount to make an adjustment. e.g. +Int:Concentration:Wizard will use the Int ability modifier to adjust concentration with a reason "Wizard".
+
+## AC
+
+AC adjustments will automatically calculate AC, flat-footed, and touch.
+
+If the protection (armor or shield) is marked as worn on the character sheet then it will be included in the calculation. Dex bonus is properly capped using the values defined on the character sheet.
+
+If the reason for the adjustment is not "Natural" then it will also be included in the touch calculation.
+
+## Concentration
+
+
+
+## Initiative
+
+## Size
+
+[Issue: Size](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/38) is not yet handled 
+
+## Any skill
+
