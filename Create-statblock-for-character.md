@@ -52,7 +52,7 @@ This is a list of all your race's special features.
 
 Racial traits are of the form `{Trait:Racial:<race>:<racial feature>}`. The racial feature should match the wording on the d20pfsrd page for that race.
 
-# Traits
+## Traits
 
 This is a list of all your non-race traits.
 
@@ -60,7 +60,7 @@ Traits are of the general form `{<type>:<category>:<name>:<selection>}`.
 
 The best way to find the correct type and category is to search the spreadsheet for the name of the trait.
 
-# Drawbacks
+## Drawbacks
 
 This is a list of your drawbacks.
 
