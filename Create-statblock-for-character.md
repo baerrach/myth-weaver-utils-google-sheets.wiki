@@ -12,9 +12,15 @@ But creating this enhanced statblock was a major manual chore. Since I had start
 
 Finding the correct grouping of tags to use in statblock commands can sometimes take a bit of work as the wording may not match the d20pfsrd page identically. Additionally some commands require additional categories that are not obvious form the d20pfsrd page, so searching through the spreadsheet database is the only option, but once found this process will save a lot of time. Some of the databases may not have the information that you require. If that is the case then please update your local copy and then submit a bug request with a link to the data you have added. The `classdb` is the currently least complete.
 
+## Myth-Weavers sheet support
+
+Both the Pathfinder and Pathfinder Experimental sheets are supported.
+
+In this document I will refer to the names of fields of the Experimental sheet.
+
 ## Handling of text
 
-The statblock generation 
+The statblock generation takes data from the Feat/Class Features/Abilities 
 
 ## Statblock Commands
 
