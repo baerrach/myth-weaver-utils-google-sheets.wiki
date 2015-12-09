@@ -16,38 +16,95 @@ Finding the correct grouping of tags to use in statblock commands can sometimes 
 
 Both the Pathfinder and Pathfinder Experimental sheets are supported.
 
-In this document I will refer to the names of fields of the Experimental sheet.
+In this document I will refer to the names of fields from the Experimental sheet.
 
 ## Handling of text
 
-The statblock generation takes data from the Feat/Class Features/Abilities 
+The statblock generation takes data from almost every part of the character sheet, the ones that have magic handling are "Feat/Class Features/Abilities", "Spells & Powers", and "Equipment".
+
+The two types of magic handling are Stablock Commands and Adjustments.
 
 ## Statblock Commands
 
-
+Commands are text surround by {}s and are handled specially by this system, often there will be multiple components to the command and these will be separate by :s. See the following sections for a complete list of the commands.
 
 ## Adjustments
 
+Adjustments are text starting with + and are attached to the specified field. Adjustments can be marked as optional and these will be displayed in the OOC comments as values within ()s. This system calculates fields using their rules based formulas and compares the value to the Myth-Weaver total fields, any discrepancies are noted as warnings in the statblock output.
 
-# Racial Traits
+**Note**: [Negative values](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/36) should also be supported but are not yet implemented.
 
-This is a list of all your race's special features. This is the second most incomplete data. 
-The maintainer, jreyst@gmail.com, may not want to include the race traits in his database. I've yet to hear back from my request. If he is not interested then I will separate that information out into another tab and maintain it myself.
-
-
+Adjustments are valuable as they show **how** the total value is calculated. On the Myth-Weaver sheets you have limited options in specifying adjustments. This is especially limiting when there is more than one "misc" adjustment and something changes, knowing how to change the "misc" field becomes complicated. The Myth-Weaver sheet also has no understanding of adjustments granted when certain conditions are met. If you have provided the adjustment correctly on your character sheet, then the statblock generator will include the bonus in the totals between ()s to indicate that it is optional, as well as in the OOC block which describes how the total was calculated.
 
 # Traits
 
+All traits are of the form {<type>:<category>:<name>:<selection>} where type, category, and name must match values in the `traitsdb`, and selection is an optional value.
+
+Each of the trait blocks "Racial traits", "Traits", and "Drawbacks" will use the trait:category:name:selection as the text to display in the statblock as the OOC text, and the OOC message will be the `Description` field of the `traitsdb`. If there was a selection then that will be appended to the OOC message block as well.
+
+All of these are defined in the "Feat/Class Features/Abilities" character sheet.
+    
+## Racial Traits
+
+This is a list of all your race's special features. 
+
+*This is the second most incomplete data set.* The maintainer, jreyst@gmail.com, may not want to include the race traits in his traits database. I've yet to hear back from my request. If he is not interested then I will separate that information out into another spreadsheet and maintain it myself.
+
+Racial traits are of the form {Trait:Racial:<race>:<racial feature>}. The racial feature should match the wording on the d20pfsrd page for that race.
+
+# Traits
+
+This is a list of all your non-race traits.
+
+Traits are of the general form {<type>:<category>:<name>:<selection>}.
+
+The best way to find the correct type and category is to search the spreadsheet for the name of the trait.
+
 # Drawbacks
+
+This is a list of your drawbacks.
+
+*This is an incomplete data set.* [Issue: Add drawbacks](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/37)
+
+Drawbacks are of the form {Drawback::<name>}. **Note**: Category is left empty.
 
 # Class Features
 
+Class features are of the form {Class:<class>:<feature>:<selection>} defined in the "Feat/Class Features/Abilities" character sheet. The values for class and feature must match values in the `classdb`, and selection is an optional value.
+
+*This is an incomplete data set.*  [Issue: Additional classes in the classdb](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues?q=is%3Aissue+%22in+classdb%22+is%3Aopen)
+
+If you have multiple classes then they are sorted alphabetically.
+
+Archetypes are handled by placing the archetype as a suffix to the class in ()s. e.g. "Investigator (Sleuth)".
+
 # Languages
+
+No magic handling.
+
+Taken directly from the "Languages" text blocks of the character sheet and are presented in the same order as entered on the character sheet.
 
 # Feats
 
+Feats are of the form {Feat:<type>:<name>:<selection>} defined in the "Feat/Class Features/Abilities" character sheet. The values for type and name must match values in the `classdb`, and selection is an optional value.
+
+The best way to find the correct type is to search the spreadsheet for the name of the feat.
+
 # Skills
 
+Skills are taken from the "Skills" section of the character sheet. Only the total value is used from the sheet as this value is recalculated as per the rules formula, and includes any adjustments.
+
+Skills are broken into three sections in the statblock; trained, untrained, and unusable (any skill that requires training before it can be used; generally with a maximum check DC)
+
 # Spells
+
+Spells are taken from "Spells & Powers" of the character sheet.
+
+Fields take one of two forms:
+
+* Spell definition<name>:<note>:<classname>; where note and classname are optional.
+* {<classname>:Type:<Arcane || Divine>:<Prepared || Spontaneous>}
+
+Once you have defined the spell type your class uses, e.g. {Wizard:Type:Arcane:Prepared} then this will set the default classname for all spell definitions
 
 # Dailies
