@@ -10,19 +10,19 @@ As a player, I was creating overly elaborate statblocks. The ones that come with
 
 But creating this enhanced statblock was a major manual chore. Since I had started creating Dossier Dominator, and it already had the character details locally, extending it to support statblock generation was not too difficult.
 
-Finding the correct grouping of tags to use in statblock commands can sometimes take a bit of work as the wording may not match the d20pfsrd page identically. Additionally some commands require additional categories that are not obvious form the d20pfsrd page, so searching through the spreadsheet database is the only option, but once found this process will save a lot of time. Some of the databases may not have the information that you require. If that is the case then please update your local copy and then submit a bug request with a link to the data you have added. The `classdb` is the currently least complete.
+Finding the correct grouping of tags to use in statblock commands can sometimes take a bit of work as the wording may not match the d20pfsrd page identically. Additionally some commands require additional categories that are not obvious form the d20pfsrd page, so searching through the spreadsheet database is the only option, but once found this process will save a lot of time. Some of the databases may not have the information that you require. If that is the case then please update your local copy and then submit a bug request with a link to the data you have added. The `classdb` is the currently the least complete.
 
 ## Myth-Weavers sheet support
 
 Both the Pathfinder and Pathfinder Experimental sheets are supported.
 
-In this document I will refer to the names of fields from the Experimental sheet.
+This document will refer to the names of fields from the Experimental sheet.
 
 ## Handling of text
 
-The statblock generation takes data from almost every part of the character sheet, the ones that have magic handling are "Feat/Class Features/Abilities", "Spells & Powers", and "Equipment".
+The statblock generation takes data from almost every part of the character sheet, the ones that have magic handling are "Feat/Class Features/Abilities", "Spells & Powers", and ["Equipment" - not yet implemented See Issue](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/2).
 
-The two types of magic handling are Stablock Commands and Adjustments.
+The two types of magic handling are Statblock Commands and Adjustments.
 
 ## Statblock Commands
 
@@ -159,7 +159,7 @@ If no spell casting class details are defined a reasonable statblock is generate
 
 ## Spell definition
 
-Spell definitions are of the form `<name>:<note>:<classname>`; where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions.
+Spell definitions are of the form `<name>:<note>:<classname>` where note and classname are optional. Most of the time just the spell name is needed. **Note**: no {}s are needed for spell definitions.
 
 If note is specified then it will be appended to the name in the statblock. This is useful for when an ability increases the DC of the spell, or maybe the duration.
 
@@ -167,13 +167,13 @@ Once the spell casting class details are defined then this will set the default 
 
 # Dailies
 
-Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` defined in the "Feat/Class Features/Abilities" character sheet. Where note is optional.
+Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` where note is optional and defined in the "Feat/Class Features/Abilities" character sheet.
 
 # Adjustments
 
 Anything that has a 'value' should be adjustable, but right now this system might not yet support it (e.g. HP is not adjustable).
 
-All adjustments are specified in the Feat/Class Features/Abilities" character sheet and start with `+` or `-` [negative values not yet supported](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/36).
+All adjustments are specified in the "Feat/Class Features/Abilities" character sheet and start with `+` or `-` (**Note**: [negative values not yet supported](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/36)).
 
 The format of adjustments is `+<value>:<to>:<reason>:<conditional>` where value is the amount to adjust, to specifies what will be adjusted, the reason for the adjustment, and if conditional is `true` then the adjustment won't be part of the base calculation and will be shown in the statblock surrounded by ()s.
 
@@ -183,15 +183,17 @@ If the amount to adjust is an ability, then the ability modifier will be used as
 
 AC adjustments will automatically calculate AC, flat-footed, and touch.
 
-If the protection (armor or shield) is marked as worn on the character sheet then it will be included in the calculation. Dex bonus is properly capped using the values defined on the character sheet.
+Any item in the "Armor / Protective Items" character sheet that is marked as worn will be included in the calculation. Dex bonus is properly capped using the values defined in the item.
 
 If the reason for the adjustment is not "Natural" then it will also be included in the touch calculation.
 
 ## Concentration
 
-
+[Concentration checks](http://www.d20pfsrd.com/magic#TOC-Concentration) require you to specify all the adjustments, as there is no way for the system to determine what your caster level is from the Myth-Weavers character sheet.
 
 ## Initiative
+
+Initiative will automatically add the Dex modifier to the formula. You only need to provide any additional adjustements.
 
 ## Size
 
@@ -199,3 +201,5 @@ If the reason for the adjustment is not "Natural" then it will also be included 
 
 ## Any skill
 
+All skills will automatically add the class skill bonus, the numbers of ranks, the correct Ability modifier, and any Armor Check Penaly all defined on the character sheet. The misc field is ignored, you will need to add these as adjustments.
+To adjust a skill use the skill name as the value for "to".
