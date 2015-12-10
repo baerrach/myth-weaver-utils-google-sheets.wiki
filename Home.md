@@ -4,7 +4,7 @@ After [installation](https://github.com/baerrach/myth-weaver-utils-google-sheets
 
 All of the commands, except for statblock generation, use a cached copy of your Myth-Weavers character sheet that is stored in the `Sheet Data` column of the `Characters` sheet.
 
-*Note*: all menu options contain hints in ()s that indicate what spreadsheet needs to be active, and what cell needs to be selected. Some commands will work anywhere and indicate what data will be used.
+**Note**: all menu options contain hints in ()s that indicate what spreadsheet needs to be active, and what cell needs to be selected. Some commands will work anywhere and indicate what data will be used.
 
 # Available Commands
 
