@@ -1,6 +1,6 @@
 # Using Dossier Dominator
 
-After [installation](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Installing), you need to have a single spreadsheet named `Characters`, the first column contains the Myth-Weaver Sheet Id of the characters you want to work with. You will also need spreadsheets containing copies of the required [databases](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Databases). If you copied the example spreadsheet then you should have all this, but the database may not be up-to-date.
+After [installation](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Installing), you need to have a single spreadsheet named `Characters`, the first column contains the Myth-Weaver Sheet Id of the characters you want to work with. You will also need spreadsheets containing copies of the required [databases](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Databases). If you copied the example spreadsheet then you should have all this, but the databases may not be up-to-date.
 
 All of the commands, except for statblock generation, use a cached copy of your Myth-Weavers character sheet that is stored in the `Sheet Data` column of the `Characters` sheet.
 
