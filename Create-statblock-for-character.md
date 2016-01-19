@@ -197,7 +197,11 @@ Initiative will automatically add the Dex modifier to the formula. You only need
 
 ## Size
 
-[Issue: Size](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/38) is not yet handled 
+No magic handling.
+
+Taken directly from the size field on the character sheet.
+
+This will automaticll adjust AC, Fly and Stealth skills, CMB uses Dex instead of Str when Tiny or smaller, and CMD.
 
 ## Any skill
 
