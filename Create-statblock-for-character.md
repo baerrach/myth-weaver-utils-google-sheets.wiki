@@ -189,9 +189,13 @@ If the reason for the adjustment is not "Natural" then it will also be included 
 
 [Concentration checks](http://www.d20pfsrd.com/magic#TOC-Concentration) require you to specify all the adjustments, as there is no way for the system to determine what your caster level is from the Myth-Weavers character sheet.
 
+## CMB and CMD
+
+Adjustments can be made to CMB and CMD.
+
 ## Initiative
 
-Initiative will automatically add the Dex modifier to the formula. You only need to provide any additional adjustements.
+Initiative will automatically add the Dex modifier to the formula. You only need to provide any additional adjustments.
 
 ## Size
 
@@ -199,7 +203,11 @@ No magic handling.
 
 Taken directly from the size field on the character sheet.
 
-This will automaticll adjust AC, Fly and Stealth skills, CMB uses Dex instead of Str when Tiny or smaller, and CMD.
+This will automatically adjust AC, Fly and Stealth skills, CMB uses Dex instead of Str when Tiny or smaller, and CMD.
+
+## Any saving throw
+
+Adjustments can be made to Fort, Ref, and Will.
 
 ## Any skill
 
