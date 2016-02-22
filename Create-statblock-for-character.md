@@ -163,6 +163,8 @@ If note is specified then it will be appended to the name in the statblock. This
 
 Once the spell casting class details are defined then this will set the default classname for all spell definitions. You will only need to specify a classname if you are somehow able to cast spells from different classes; e.g. multi-classing, an archetype ability, or gestalt.
 
+The `# Cast/Mem` or `Mem` field is of the form `<# Cast>/<Mem>` where both of these values can be anything you want. You will often want them to be numbers for most spells, and for cantrips/orisions that you can cast infinitely something like `-/-`, or `~/~`.
+
 # Dailies
 
 Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` where note is optional and defined in the "Feat/Class Features/Abilities" character sheet.
