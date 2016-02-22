@@ -36,9 +36,9 @@ Adjustments are valuable as they show **how** the total value is calculated. On 
 
 # Traits
 
-All traits are of the form `{<type>:<category>:<name>:<selection>}` where type, category, and name must match values in the `traitsdb`, and selection is an optional value.
+All traits are of the form `{Trait:<type>:<category>:<name>:<selection>}` where type, category, and name must match values in the `traitsdb`, and selection is an optional value.
 
-Each of the trait blocks "Racial traits", "Traits", and "Drawbacks" will use the trait:category:name:selection as the text to display in the statblock as the OOC text, and the OOC message will be the `Description` field of the `traitsdb`. If there was a selection then that will be appended to the OOC message block as well.
+Each of the trait blocks "Racial traits", "Traits", and "Drawbacks" will use the `selection` as the text to display in the statblock as OOC text, and the OOC message will be the `Description` field of the `traitsdb`. If there was a selection then that will be appended to the OOC message block as well.
 
 All of these are defined in the "Feat/Class Features/Abilities" character sheet.
     
@@ -54,7 +54,7 @@ Racial traits are of the form `{Trait:Racial:<race>:<racial feature>}`. The raci
 
 This is a list of all your non-race traits.
 
-Traits are of the general form `{<type>:<category>:<name>:<selection>}`.
+Traits are of the general form `{Trait:<type>:<category>:<name>:<selection>}`.
 
 The best way to find the correct type and category is to search the spreadsheet for the name of the trait.
 
@@ -64,7 +64,7 @@ This is a list of your drawbacks.
 
 *This is an incomplete data set.* [Issue: Add drawbacks](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/37)
 
-Drawbacks are of the form `{Drawback::<name>}`. **Note**: Category is left empty.
+Drawbacks are of the form `{Trait:Drawback::<name>}`. **Note**: Category is left empty.
 
 # Class Features
 
