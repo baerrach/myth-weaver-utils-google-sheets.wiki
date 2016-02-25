@@ -189,7 +189,7 @@ Anything that has a 'value' should be adjustable, but right now this system migh
 
 All adjustments are specified in the "Feat/Class Features/Abilities" character sheet and start with `+` or `-`.
 
-The format of adjustments is `+<value>:<to>:<reason>:<conditional>` where value is the amount to adjust, to specifies what will be adjusted, the reason for the adjustment, and if conditional is `true` then the adjustment won't be part of the base calculation and will be shown in the statblock surrounded by ()s.
+The format of adjustments is `+<value>:<to>:<reason>:<conditional>` where value is the amount to adjust, to specifies what will be adjusted, the reason for the adjustment, and if any value is specified for conditional then the adjustment won't be part of the base calculation and will be shown in the statblock surrounded by ()s.
 
 If the amount to adjust is an ability, then the ability modifier will be used as the amount to make an adjustment. e.g. +Int:Concentration:Wizard will use the Int ability modifier to adjust concentration with a reason "Wizard".
 
