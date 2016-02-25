@@ -94,6 +94,20 @@ Skills are taken from the "Skills" section of the character sheet. Only the tota
 
 Skills are broken into three sections in the statblock; trained, untrained, and unusable (any skill that requires training before it can be used; generally with a maximum check DC)
 
+## Trained/Untrained Skills
+
+The default list of trained skills is: "Disable Device", "Handle Animal", "Knowledge (Arcana)", "Knowledge (Dungeoneering)", "Knowledge (Engineering)", "Knowledge (Geography)", "Knowledge (History)", "Knowledge (Local)", "Knowledge (Nature)", "Knowledge (Nobility)", "Knowledge (Planes)", "Knowledge (Religion)", "Linguistics", "Profession", "Sleight of Hand", "Spellcraft", "Use Magic Device"
+
+Many classes have abilities that can adjust this list.
+
+In the "Feat/Class Features/Abilities" section you can specify `{Trained Skills:-<skill name>:+<skill name>:...}`
+
+Where 
+* -<skill name> removes the skill from the list requiring training.
+* +<skill name> adds the skill to the list requiring training.
+
+Each skill to adjust is separated via ":"
+
 # Spells
 
 Spells are taken from "Spells & Powers" of the character sheet.
