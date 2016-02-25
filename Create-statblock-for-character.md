@@ -228,4 +228,9 @@ Adjustments can be made to Fort, Ref, and Will.
 ## Any skill
 
 All skills will automatically add the class skill bonus, the numbers of ranks, the correct Ability modifier, and any Armor Check Penaly all defined on the character sheet. The misc field is ignored, you will need to add these as adjustments.
+
 To adjust a skill use the skill name as the value for "to".
+
+**Note**: If the "to" matches the start of the skill then it will apply to all matches. 
+
+e.g. `+1:Knowledge:Bardic Knowledge` will apply an adjustment to all Knowledge skills.
