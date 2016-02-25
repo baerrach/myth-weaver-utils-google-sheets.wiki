@@ -103,8 +103,8 @@ Many classes have abilities that can adjust this list.
 In the "Feat/Class Features/Abilities" section you can specify `{Trained Skills:-<skill name>:+<skill name>:...}`
 
 Where 
-* -<skill name> removes the skill from the list requiring training.
-* +<skill name> adds the skill to the list requiring training.
+* -\<skill name\> removes the skill from the list requiring training.
+* +\<skill name\> adds the skill to the list requiring training.
 
 Each skill to adjust is separated via ":"
 
