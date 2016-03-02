@@ -16,7 +16,7 @@ All of the commands, except for statblock generation, use a cached copy of your 
 * [Create dossier summary (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-dossier-summary)
 * [Create GM dice roll bbcodes (using all "Characters")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-GM-dice-roll-bbcodes)
 * [Create encumbrance for character ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-encumbrance-for-character)
-* [Create myth-weaver sheet magic codes ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-myth-weaver-sheet-magic-codes]
+* [Create myth-weaver sheet magic codes ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-myth-weaver-sheet-magic-codes)
 * [Create statblock for character ("Characters:active row")](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-statblock-for-character)
 
 ## Data Cleansing
