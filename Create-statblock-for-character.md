@@ -30,7 +30,7 @@ Commands are text surround by `{}`s and are handled specially by this system, of
 
 ## Adjustments
 
-Adjustments are text starting with + and are attached to the specified field. Adjustments can be marked as optional and these will be displayed in the OOC comments as values within ()s. This system calculates fields using their rules based formulas and compares the value to the Myth-Weaver total fields, any discrepancies are noted as warnings in the statblock output.
+Adjustments are text starting with `+` or `-` and are attached to the specified field. Adjustments can be marked as optional and these will be displayed in the OOC comments as values within ()s. This system calculates fields using their rules based formulas and compares the value to the Myth-Weaver total fields, any discrepancies are noted as warnings in the statblock output.
 
 Adjustments are valuable as they show **how** the total value is calculated. On the Myth-Weaver sheets you have limited options in specifying adjustments. This is especially limiting when there is more than one "misc" adjustment and something changes, knowing how to change the "misc" field becomes complicated. The Myth-Weaver sheet also has no understanding of adjustments granted when certain conditions are met. If you have provided the adjustment correctly on your character sheet, then the statblock generator will include the bonus in the totals between ()s to indicate that it is optional, as well as in the OOC block which describes how the total was calculated.
 
