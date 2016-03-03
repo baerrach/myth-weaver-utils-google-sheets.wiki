@@ -20,7 +20,7 @@ This document will refer to the names of fields from the Experimental sheet.
 
 ## Handling of text
 
-The statblock generation takes data from almost every part of the character sheet, the ones that have magic handling are "Feat/Class Features/Abilities", "Spells & Powers", and ["Equipment" - not yet implemented See Issue](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/2).
+The statblock generation takes data from almost every part of the character sheet, the ones that have magic handling are "Feat/Class Features/Abilities", "Spells & Powers", and ["Equipment"](https://github.com/baerrach/myth-weaver-utils-google-sheets/wiki/Create-encumbrance-for-character).
 
 The two types of magic handling are Statblock Commands and Adjustments.
 
