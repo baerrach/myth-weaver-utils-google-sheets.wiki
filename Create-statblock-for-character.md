@@ -62,8 +62,6 @@ The best way to find the correct type and category is to search the spreadsheet 
 
 This is a list of your drawbacks.
 
-*This is an incomplete data set.* [Issue: Add drawbacks](https://github.com/baerrach/myth-weaver-utils-google-sheets/issues/37)
-
 Drawbacks are of the form `{Trait:Drawback::<name>}`. **Note**: Category is left empty.
 
 # Class Features
