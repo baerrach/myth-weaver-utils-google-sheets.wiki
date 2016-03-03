@@ -179,7 +179,9 @@ The `# Cast/Mem` or `Mem` field is of the form `<# Cast>/<Memorized>` where both
 
 # Dailies
 
-Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` where note is optional and defined in the "Feat/Class Features/Abilities" character sheet.
+Dailies are of the form `{Daily:<name>:<used>/<available>:<note>}` where note is optional.
+
+All of these are defined in the "Feat/Class Features/Abilities" section of the character sheet.
 
 # Adjustments
 
