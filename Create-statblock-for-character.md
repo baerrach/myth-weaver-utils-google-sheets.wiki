@@ -26,7 +26,7 @@ The two types of magic handling are Statblock Commands and Adjustments.
 
 ## Statblock Commands
 
-Commands are text surround by {}s and are handled specially by this system, often there will be multiple components to the command and these will be separate by :s. See the following sections for a complete list of the commands.
+Commands are text surround by `{}`s and are handled specially by this system, often there will be multiple components to the command and these will be separate by `:`s. See the following sections for a complete list of the commands.
 
 ## Adjustments
 
