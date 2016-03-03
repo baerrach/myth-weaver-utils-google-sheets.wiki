@@ -6,11 +6,11 @@ A column, in the same order as the `Characters` sheet, will be created with the 
 
 # Overview
 
-As a player, I was creating overly elaborate statblocks. The ones that come with the myth-weavers sheets via `Generate Statblock` have a great overview, but I found for my preferred posting style (and especially across multiple games) I liked to be reminded of what my character can do which was easily visible when I preview the post. I also found it great to be able cut and paste key information from the statblock for inclusion in OOC/action spoiler tags. And depending on the GM having everything 'in the post' instead of on another page was a handy reference.
+As a player, I was creating overly elaborate statblocks. The ones that come with the myth-weavers sheets via `Generate Statblock` have a great overview, but I found for my preferred posting style (and especially across multiple games) I liked to be reminded of what my character can do in an easily visible preview of the post. I also found it great to be able cut and paste key information from the statblock for inclusion in OOC/action spoiler tags. And depending on the GM having everything 'in the post' instead of on another page was a handy reference.
 
 But creating this enhanced statblock was a major manual chore. Since I had started creating Dossier Dominator, and it already had the character details locally, extending it to support statblock generation was not too difficult.
 
-Finding the correct grouping of tags to use in statblock commands can sometimes take a bit of work as the wording may not match the d20pfsrd page identically. Additionally some commands require additional categories that are not obvious form the d20pfsrd page, so searching through the spreadsheet database is the only option, but once found this process will save a lot of time. Some of the databases may not have the information that you require. If that is the case then please update your local copy and then submit a bug request with a link to the data you have added. The `classdb` is the currently the least complete.
+Finding the correct grouping of tags to use in statblock commands can sometimes take a bit of work as the wording may not match the d20pfsrd page identically. Additionally some commands require additional categories that are not obvious form the d20pfsrd page, so searching through the spreadsheet database is the only option, but once found this process will save a lot of time. Some of the databases may not have the information that you require. If that is the case then please update your local copy and then submit a bug request with a link to the data you have added. The `classdb` is currently the least complete.
 
 ## Myth-Weavers sheet support
 
